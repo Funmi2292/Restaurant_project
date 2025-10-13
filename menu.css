@@ -511,7 +511,7 @@ font-size: 2rem;
    .section-heading-container .section-title{
     font-size: 3rem;
    }
-   
+     
 .section-heading-container .section-subtitle{
     font-size:  1rem;
 }
@@ -523,5 +523,54 @@ font-size: 2rem;
     .menu-container .menu-item{
         margin-bottom: 2rem;
     }
+.menu-container .menu-item .item-info h3{
+    font-size: 2.2rem;
+}
+.menu-container .menu-item > p{
+    font-size: 1.8rem;
+}
 
+.menu-container .menu-item .item-info p{
+    font-size: 1rem;
+}
+
+.reservation-container{
+    padding: 3rem 1rem;
+}
+
+.contact-container{
+    padding: 2rem;
+}
+.left .footer-title{
+    font-size: 2.5rem;
+}
+.left .footer-subtitle{
+    font-size: 1.5rem;
+}
+
+
+.copyright-container{
+    padding: 2rem 1rem;
+    font-size: 1rem;
+}
+}
+
+/* Extra mail devices */
+
+@media screen and (amx-width:320px) {
+.title{
+    font-size: 2.8rem;
+}
+.section-heading-container .section-title{
+    font-size: 2.5rem;
+}
+.menu-container .menu-item .item-info h3{
+    font-size: 1.6rem;
+}
+.menu-container .menu-item > p{
+    font-size: 1.5rem;
+}
+.left .footer-title{
+    font-size: 2rem;
+}
 }
